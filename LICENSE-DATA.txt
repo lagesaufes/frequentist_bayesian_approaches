@@ -1,0 +1,7 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+The documentation (README.md, DATA_DICTIONARY.md, docs/) and the aggregated
+results (results/) in this repository are licensed under CC BY 4.0.
+License text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Copyright (c) 2026 Rodrigo Pratte Santos, Willian dos Santos Poton, Saulo Almeida Morellato, Renato Ribeiro Siman
