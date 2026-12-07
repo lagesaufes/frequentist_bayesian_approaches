@@ -14,7 +14,7 @@ ent  <- file.path(raiz, "Saídas brutas", "resultados_integrados")
 rev  <- file.path(raiz, "Saídas brutas", "revisao_v2")
 sai  <- file.path(raiz, "Saidas_para_o_Artigo")
 supl <- file.path(sai, "Material_Suplementar")
-figd <- file.path(raiz, "Artigo", "06_Figures")
+figd <- file.path(raiz, "Artigo", "05_Figures")
 for (p in c(sai, supl, figd)) dir.create(p, showWarnings = FALSE, recursive = TRUE)
 
 ler <- function(...) suppressMessages(read_excel(file.path(...)))
