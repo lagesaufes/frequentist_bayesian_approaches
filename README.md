@@ -67,7 +67,7 @@ The scripts document the analyses and need the analysis file, saved as `Script/d
 1. Main analyses (R 4.3.2, Stan toolchain, Quarto, LaTeX): in `Script/`, run `quarto render 2.analise_v6_Pratte.qmd`. Packages: tidyverse, readxl, openxlsx, officer, flextable, gt, gtsummary, MASS, car, GGally, nortest, lmtest, glmtoolbox, ecostats, hnp, ResourceSelection, brms, posterior, bayesplot, brant, detectseparation, logistf, scales.
 2. Copy the `resultados*` folders created in `Script/` to a folder named `Saídas brutas` at the repository root.
 3. From the root (R 4.6.1): `Rscript --encoding=UTF-8 Script/3.sensibilidades_v2.R .` and then `Rscript --encoding=UTF-8 Script/4.local_bayes_v2.R .` (readxl, dplyr, tidyr, writexl, logistf, detectseparation, lme4, rstanarm).
-4. Create the folder `Artigo/05_Supporting_Information`, then run `Rscript --encoding=UTF-8 Script/5.tabelas_figuras_v2.R . .` and `Rscript --encoding=UTF-8 Script/6.online_resource_2_en.R .` (also ggplot2 and jsonlite). They rebuild the tables, figures and results workbook. Without the private key, script 5 draws new site codes, which will differ from those in the article.
+4. Create the folder `Artigo/04_Supporting_Information`, then run `Rscript --encoding=UTF-8 Script/5.tabelas_figuras_v2.R . .` and `Rscript --encoding=UTF-8 Script/6.online_resource_2_en.R .` (also ggplot2 and jsonlite). They rebuild the tables, figures and results workbook. Without the private key, script 5 draws new site codes, which will differ from those in the article.
 
 ## Ethics
 
