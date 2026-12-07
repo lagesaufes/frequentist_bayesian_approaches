@@ -8,7 +8,7 @@ suppressPackageStartupMessages({library(readxl); library(writexl); library(dplyr
 args <- commandArgs(trailingOnly = TRUE)
 raiz <- if (length(args)) args[1] else normalizePath("..")
 ent <- file.path(raiz, "Saidas_para_o_Artigo", "Material_Suplementar", "Online_Resource_2_Results.xlsx")
-sai <- file.path(raiz, "Artigo", "06_Supporting_Information", "Online_Resource_2_Results.xlsx")
+sai <- file.path(raiz, "Artigo", "05_Supporting_Information", "Online_Resource_2_Results.xlsx")
 aba <- function(s) suppressMessages(read_excel(ent, sheet = s))
 chave <- function(x) {
   k <- gsub("[^a-z0-9]", "", chartr("áàâãéêíóôõúç", "aaaaeeiooouc", tolower(x)))
