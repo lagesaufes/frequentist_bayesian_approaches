@@ -19,7 +19,7 @@ other attached packages:
 [1] lme4_2.0-6      Matrix_1.7-5    rstanarm_2.32.2 Rcpp_1.1.2      writexl_2.0.1   tidyr_1.3.2     dplyr_1.2.1     readxl_1.5.0.1 
 
 loaded via a namespace (and not attached):
- [1] tidyselect_1.2.1     farver_2.1.2         loo_2.10.1           S7_0.2.2             fastmap_1.2.0        tensorA_0.36.2.1     shinystan_2.7.0     
+ [1] tidyselect_1.2.1     farver_2.1.2         loo_2.10.1           S7_1.0.1             fastmap_1.2.0        tensorA_0.36.2.1     shinystan_2.7.0     
  [8] promises_1.5.0       shinyjs_2.1.1        digest_0.6.39        mime_0.13            lifecycle_1.0.5      StanHeaders_2.39.1.1 survival_3.8-6      
 [15] magrittr_2.0.5       posterior_1.8.1      compiler_4.6.1       rlang_1.3.0          tools_4.6.1          igraph_2.3.4         htmlwidgets_1.6.4   
 [22] pkgbuild_1.4.8       curl_8.0.0           plyr_1.8.9           RColorBrewer_1.1-3   dygraphs_1.1.1.6     abind_1.4-8          miniUI_0.1.2        
