@@ -379,7 +379,7 @@ for (L in c("pt", "en")) {
     labs(x = if (L == "pt") "Odds ratio (escala logarítmica)" else "Odds ratio (log scale)", y = NULL) +
     guides(colour = guide_legend(nrow = 2), shape = guide_legend(nrow = 2)) +
     tema + theme(panel.grid.major.y = element_blank(), axis.text.y = element_text(size = 7.5))
-  salvar(g1, "Fig1", L, 7, 8.6)
+  salvar(g1, "Fig1", L, 6.85, 8.6)
 
   # Fig 2: percentual por local (anonimizado), agrupado por área
   # códigos anônimos: sorteados uma única vez dentro de cada grupo (sem relação com o nome)
@@ -413,7 +413,7 @@ for (L in c("pt", "en")) {
                         name = if (L == "pt") "% de concordância (Q13: % sim)" else "% agreeing (Q13: % yes)") +
     facet_grid(. ~ grupo, scales = "free_x", space = "free_x") + labs(x = NULL, y = NULL) +
     tema + theme(panel.grid = element_blank(), legend.title = element_text(), legend.position = "bottom")
-  salvar(g2, "Fig2", L, 7.2, 4.4)
+  salvar(g2, "Fig2", L, 6.85, 4.4)
 
   # Fig 3: concordância de coeficientes
   s1e <- s1[est, ]
